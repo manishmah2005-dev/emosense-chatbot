@@ -1,0 +1,8 @@
+gradio
+transformers
+torch
+gtts
+langdetect
+deep-translator
+SpeechRecognition
+requests
